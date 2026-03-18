@@ -1,0 +1,19 @@
+{
+  "name": "uptut-chatbot",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspace=apps/api",
+    "build:widget": "npm run build --workspace=@uptut/widget",
+    "build:api": "npm run build --workspace=apps/api",
+    "build:all": "npm run build:widget && cp apps/widget/dist/uptut-chat.js apps/api/public/uptut-chat.js && npm run build:api",
+    "secret-scan": "node scripts/secret-scan.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@uptut/widget",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/uptut-chat.js",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --minify --outfile=dist/uptut-chat.js --format=iife --global-name=UptutChat",
+    "dev": "esbuild src/index.ts --bundle --outfile=dist/uptut-chat.js --format=iife --global-name=UptutChat --watch"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  }
+}
